@@ -1,0 +1,11 @@
+InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country
+100001,AA01,Notebook,2,01/12/2010 09:00,3.50,10001,United Kingdom
+100001,BB02,Pen Set,1,01/12/2010 09:00,5.00,10001,United Kingdom
+100002,AA01,Notebook,4,02/12/2010 10:30,3.50,10002,France
+100003,CC03,Desk Lamp,1,03/12/2010 11:15,18.00,10002,France
+100004,DD04,Storage Box,3,04/12/2010 13:00,4.00,10003,Germany
+100005,BB02,Pen Set,2,05/12/2010 14:00,5.00,,United Kingdom
+C100006,AA01,Notebook,-2,06/12/2010 09:30,3.50,10001,United Kingdom
+100007,AA01,Notebook,-1,07/12/2010 10:00,3.50,10002,France
+100008,EE05,Unknown Price,1,08/12/2010 10:00,0,10004,Spain
+100009,FF06,Missing Date,1,,2.00,10005,Spain
